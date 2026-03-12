@@ -1,0 +1,5 @@
+{
+    "hotkey": "alt+j",
+    "search_threshold": 0.4,
+    "model_name": "paraphrase-multilingual-MiniLM-L12-v2"
+}

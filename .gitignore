@@ -1,0 +1,14 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+*.md
+*.db
+model_cache
+# Python 字节码
+__pycache__/
+*.py[cod]
+*$py.class
+
+.idea/
+
